@@ -1,6 +1,6 @@
 # Hi, I'm Md Syed Fahim
 
-I'm a Computer Science junior at **John Jay College of Criminal Justice** in NYC (Expected graduation: May 2028), building on an Associate degree in Computer Science from **Borough of Manhattan Community College (BMCC)**. My focus spans software engineering, systems & computer architecture (C++, low-level data representation), and applied AI / LLM workflows.
+I'm a Computer Science and Information Security Major at John Jay College of Criminal Justice in NYC (Expected graduation: May 2028), and a graduate of Borough of Manhattan Community College (BMCC) with an Associate degree in Computer Network Technology (CNT). My focus spans software engineering, systems & computer architecture (C++, low-level data representation), applied AI / LLM workflows, and PC building & hardware diagnostics.
 
 ---
 
