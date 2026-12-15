@@ -26,6 +26,8 @@ I'm a Computer Science and Information Security Major at John Jay College of Cri
 ![Make](https://img.shields.io/badge/Make-427819?style=flat-square)
 ![Adobe Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square)
 ![Adobe Illustrator](https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=flat-square)
+![PC Building](https://img.shields.io/badge/PC%20Building-374151?style=flat-square)
+![Hardware Diagnostics & Repair](https://img.shields.io/badge/Hardware%20Diagnostics%20%26%20Repair-374151?style=flat-square)
 
 ---
 
@@ -33,9 +35,9 @@ I'm a Computer Science and Information Security Major at John Jay College of Cri
 
 | Project | Focus | Description | Repository |
 | :--- | :--- | :--- | :--- |
-| **Systems & Data Structures** | `C++` · `CMake` | Low-level memory-aware data structures and systems utilities built with deterministic resource management and clean interfaces. | [`Necrolyte444/<repo-name>`](https://github.com/Necrolyte444/<repo-name>) |
-| **Precision & Quantization Benchmark** | `C++` · `Python` | Comparative benchmarking harness evaluating numeric precision, quantization trade-offs, memory footprint, and throughput. | [`Necrolyte444/<repo-name>`](https://github.com/Necrolyte444/<repo-name>) |
-| **LLM API Router & Pipeline** | `Python` · `LLMs` | Multi-provider LLM routing and prompt-pipeline tool with structured outputs, fallback handling, and automated workflow execution. | [`Necrolyte444/<repo-name>`](https://github.com/Necrolyte444/<repo-name>) |
+| **memforge-cpp** | `C++20` · `CMake` | Header-only arena allocator, heap-free ring buffer, and contiguous open-addressing flat hash map with benchmarks and unit tests. | [`Necrolyte444/memforge-cpp`](https://github.com/Necrolyte444/memforge-cpp) |
+| **quantbench** | `C++20` · `Python` | Precision and quantization harness comparing FP32 against bit-level FP16, INT8, and nibble-packed INT4 kernels for error and throughput. | [`Necrolyte444/quantbench`](https://github.com/Necrolyte444/quantbench) |
+| **llm-router** | `Python` · `LLMs` | Multi-provider LLM router and prompt-pipeline runner with retry/fallback policies, cost tracking, and zero external dependencies. | [`Necrolyte444/llm-router`](https://github.com/Necrolyte444/llm-router) |
 
 ---
 
