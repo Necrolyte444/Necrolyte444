@@ -1,4 +1,4 @@
-# // Hi, I'm Md Syed Fahim
+# Hi, I'm Md Syed Fahim
 
 ![Focus](https://img.shields.io/badge/FOCUS-SYSTEMS%20%C2%B7%20INFOSEC%20%C2%B7%20APPLIED%20AI-0891B2?style=flat-square&labelColor=090D16)
 ![Location](https://img.shields.io/badge/BASE-NYC-6D28D9?style=flat-square&labelColor=090D16)
